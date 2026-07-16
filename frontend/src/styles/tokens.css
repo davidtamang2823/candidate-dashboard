@@ -1,0 +1,61 @@
+/*
+  Design tokens.
+
+  Concept: this is an internal "case file" review tool - reviewers open a
+  candidate's file, read the record, and log a precise score. The type
+  system reflects that split: a serif "file heading" face for identity
+  (names, titles), a plain grotesk for interface chrome, and a monospace
+  face for anything precise or machine-adjacent (scores, ids, timestamps,
+  status flags) - like stamps in a case file margin.
+*/
+:root {
+  /* Color */
+  --bg: #f3f4f7;
+  --surface: #ffffff;
+  --surface-alt: #eceef2;
+  --surface-sunken: #e7e9ee;
+  --ink: #171b21;
+  --ink-muted: #5b6472;
+  --ink-faint: #8891a0;
+  --border: #dfe2e8;
+  --border-strong: #c7cbd4;
+
+  --accent: #2b6e58;
+  --accent-hover: #235a48;
+  --accent-ink: #ffffff;
+  --accent-wash: #e7f0ec;
+
+  --warn: #a8672e;
+  --warn-wash: #f6ece0;
+  --danger: #ae4238;
+  --danger-wash: #f7e9e7;
+  --info: #3e5c99;
+  --info-wash: #e9edf6;
+  --neutral-status: #6b7280;
+  --neutral-status-wash: #eceef1;
+
+  --focus-ring: #2b6e58;
+
+  /* Type */
+  --font-display: "Fraunces", "Iowan Old Style", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  --shadow-sm: 0 1px 2px rgba(23, 27, 33, 0.06);
+  --shadow-md: 0 4px 16px rgba(23, 27, 33, 0.08);
+  --shadow-lg: 0 12px 32px rgba(23, 27, 33, 0.14);
+}

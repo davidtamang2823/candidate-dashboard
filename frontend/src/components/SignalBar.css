@@ -1,0 +1,63 @@
+.signal-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.signal-bar__segment {
+  display: inline-block;
+  background: var(--surface-sunken);
+  border-radius: 2px;
+  transition: background-color 0.12s ease, transform 0.08s ease;
+}
+
+.signal-bar--md .signal-bar__segment {
+  width: 7px;
+  height: 18px;
+}
+
+.signal-bar--sm .signal-bar__segment {
+  width: 5px;
+  height: 13px;
+}
+
+.signal-bar--xs .signal-bar__segment {
+  width: 4px;
+  height: 10px;
+}
+
+.signal-bar--lg .signal-bar__segment {
+  width: 12px;
+  height: 32px;
+  border-radius: 3px;
+}
+
+.signal-bar__segment.is-filled {
+  background: var(--accent);
+}
+
+.signal-bar--interactive {
+  cursor: pointer;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+}
+
+.signal-bar--interactive:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.signal-bar--interactive .signal-bar__segment {
+  cursor: pointer;
+}
+
+.signal-bar--interactive .signal-bar__segment:hover {
+  transform: scaleY(1.12);
+  background: var(--accent-hover);
+}
+
+.signal-bar__value {
+  margin-left: var(--space-2);
+  font-size: 12px;
+  color: var(--ink-muted);
+}
